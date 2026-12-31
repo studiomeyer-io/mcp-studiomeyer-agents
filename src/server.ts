@@ -113,7 +113,7 @@ export function createMcpServer(opts: ServerOptions) {
   const server = new Server(
     {
       name: "mcp-studiomeyer-agents",
-      version: "0.1.0",
+      version: "0.1.1",
     },
     {
       capabilities: {

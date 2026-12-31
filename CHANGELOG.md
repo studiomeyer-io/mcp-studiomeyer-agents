@@ -3,7 +3,7 @@
 All notable changes to `mcp-studiomeyer-agents` are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) — versioning: [SemVer](https://semver.org/).
 
-## [Unreleased]
+## [0.1.1] - 2026-12-31
 
 
 ### Dependency maintenance
