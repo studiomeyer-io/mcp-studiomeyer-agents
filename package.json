@@ -1,6 +1,6 @@
 {
   "name": "mcp-studiomeyer-agents",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP Server for StudioMeyer Agents customers \u2014 read your AI-Audit Fleet data and configure your agents from your own Claude/ChatGPT/Cursor.",
   "license": "MIT",
   "author": "Matthias Meyer (StudioMeyer)",
